@@ -1,0 +1,67 @@
+# =====================
+# Python / Django
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Django stuff:
+media/
+staticfiles/
+static_root/
+.env
+.env.local
+.env.*.local
+.DS_Store
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# =====================
+# Next.js / Node
+# =====================
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+
+# Production
+build/
+.cache/
+*.pid
+*.seed
+*.pid.lock
+
+# Local testing
+coverage/
+.coverage
+*.cover
+htmlcov/
+
+# OS generated
+Thumbs.db
+ehthumbs.db
+Icon?
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
